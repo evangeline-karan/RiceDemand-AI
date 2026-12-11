@@ -1,0 +1,8 @@
+{
+    "model": "Random Forest Regressor",
+    "dataset": "Simulated demonstration data",
+    "records": 1005,
+    "mae": 3.38,
+    "rmse": 4.23,
+    "r2": 0.8542
+}
