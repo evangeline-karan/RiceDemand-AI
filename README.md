@@ -159,7 +159,7 @@ RiceDemand-AI/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/RiceDemand-AI.git
+git clone https://github.com/evangeline-karan/RiceDemand-AI.git
 
 cd RiceDemand-AI
 ```
